@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Finance Dashboard",
+  "description": "A high-fidelity stock and crypto asset management dashboard with real-time analytics and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
